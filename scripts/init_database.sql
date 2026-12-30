@@ -14,7 +14,7 @@ Warning:
 */
 
 --Drop and recreate the 'DataWarehouse database 
-DROP DATABASE IF EXISTS DataWarehouse WITH (FORCE):
+DROP DATABASE IF EXISTS DataWarehouse WITH (FORCE);
 
 --Create the DataWarehouse database
 CREATE DATABASE DataWaarehouse;
